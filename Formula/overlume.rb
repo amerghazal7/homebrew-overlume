@@ -2,13 +2,13 @@
 # Copyright 2026 Amer Ghazal
 #
 # Binary formula over the macOS universal2 tar.gz; rendered by tools/release/publish_homebrew.sh
-# (1.1.0, https://github.com/amerghazal7/overlume/releases/download/v1.1.0/overlume-1.1.0-macos-universal.tar.gz, 4755f98998827849cbc181368f845d82d0a4f59cce11e10543c4943342bc3a55).
+# (1.2.0, https://github.com/amerghazal7/overlume/releases/download/v1.2.0/overlume-1.2.0-macos-universal.tar.gz, 63f7889d10ab45cf58d19261ea6635b47aa8a43a67041a61627ac8bfb61b2d6a).
 class Overlume < Formula
   desc "Real-time robot-scene rendering library behind a POD-only C++ API"
   homepage "https://github.com/amerghazal7/overlume"
-  url "https://github.com/amerghazal7/overlume/releases/download/v1.1.0/overlume-1.1.0-macos-universal.tar.gz"
-  version "1.1.0"
-  sha256 "4755f98998827849cbc181368f845d82d0a4f59cce11e10543c4943342bc3a55"
+  url "https://github.com/amerghazal7/overlume/releases/download/v1.2.0/overlume-1.2.0-macos-universal.tar.gz"
+  version "1.2.0"
+  sha256 "63f7889d10ab45cf58d19261ea6635b47aa8a43a67041a61627ac8bfb61b2d6a"
   license "Apache-2.0"
 
   depends_on macos: :ventura
